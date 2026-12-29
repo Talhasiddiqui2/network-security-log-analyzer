@@ -1,0 +1,16 @@
+{"timestamp": "2026-01-01T00:00:00Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 22, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:00Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
+{"timestamp": "2026-01-01T00:00:03Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 23, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:06Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 80, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:09Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:09Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
+{"timestamp": "2026-01-01T00:00:12Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 445, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:15Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 22, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:18Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 23, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:18Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
+{"timestamp": "2026-01-01T00:00:21Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 80, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:24Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:27Z", "src_ip": "192.0.2.25", "dst_ip": "198.51.100.10", "dst_port": 445, "protocol": "TCP", "action": "DENY"}
+{"timestamp": "2026-01-01T00:00:27Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
+{"timestamp": "2026-01-01T00:00:36Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
+{"timestamp": "2026-01-01T00:00:45Z", "src_ip": "203.0.113.7", "dst_ip": "198.51.100.10", "dst_port": 443, "protocol": "TCP", "action": "ALLOW"}
