@@ -1,6 +1,6 @@
 # Network Security Log Analyzer
 
-A SOC-oriented, offline firewall log analysis tool for learning how event correlation and detection rules work. It reads normalized firewall logs, identifies unusual denied-connection activity and produces a structured report for manual investigation.
+A SOC oriented, offline firewall log analysis tool for learning how event correlation and detection rules work. It reads normalized firewall logs, identifies unusual denied-connection activity and produces a structured report for manual investigation.
 
 ## Quick start
 
